@@ -6,7 +6,7 @@
 
 - **GroupId:** `top.year21`
 - **ArtifactId:** `computerstore`
-- **当前技术栈:** Spring Boot 3.5.3 + JDK 21 (编译目标 21) + MyBatis 3.5.9 + MySQL 8.0 + 虚拟线程
+- **当前技术栈:** Spring Boot 4.0.0-RC2 + JDK 21 (编译目标 21) + MyBatis 3.5.17 + MySQL 8.0 + fastjson2 2.0.57 + 虚拟线程
 
 ---
 
@@ -24,7 +24,8 @@ store/
 │   ├── phase0.md                        # Phase 0 迁移记录
 │   ├── phase1.md                        # Phase 1 JDK 升级记录
 │   ├── phase2.md                        # Phase 2 Spring Boot 3.1 迁移记录
-│   └── phase3.md                        # Phase 3 Spring Boot 3.5 + 虚拟线程
+│   ├── phase3.md                        # Phase 3 Spring Boot 3.5 + 虚拟线程
+│   └── phase4.md                        # Phase 4 Spring Boot 4.0 + fastjson2
 └── src/main/
     ├── java/top/year21/computerstore/
     │   ├── ComputerstoreApplication.java    # 启动类 (@SpringBootApplication + @MapperScan)
@@ -230,11 +231,12 @@ mvn clean package -DskipTests
 
 | 依赖 | 版本 | 说明 |
 |------|------|------|
-| Spring Boot | 3.5.3 | Web 框架 |
-| Spring Framework | 6.2.x | 核心框架 |
-| MyBatis Spring Boot Starter | 3.0.3 | MyBatis 集成 |
+| Spring Boot | 4.0.0-RC2 | Web 框架 |
+| Spring Framework | 7.0.0-RC3 | 核心框架 |
+| MyBatis Spring Boot Starter | 3.0.4 | MyBatis 集成 |
 | MySQL Connector J | 8.x | 数据库驱动 (com.mysql:mysql-connector-j) |
-| Tomcat Embed | 10.1.24 | 内嵌 Web 服务器 |
+| Tomcat Embed | 11.0.13 | 内嵌 Web 服务器 |
+| fastjson2 | 2.0.57 | JSON 序列化库 |
 | PageHelper Spring Boot Starter | 2.1.0 | MyBatis 分页插件 |
 | Kaptcha | 2.3.2-jakarta | 验证码生成 (top.rwocj:kaptcha) |
 | Alipay SDK | 4.23.26.ALL | 支付宝沙箱支付 |
