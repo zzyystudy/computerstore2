@@ -1,7 +1,5 @@
 package top.year21.computerstore.service.exception;
 
-import top.year21.computerstore.service.exception.ServiceException;
-
 /**
  * @author hcxs1986
  * @version 1.0
