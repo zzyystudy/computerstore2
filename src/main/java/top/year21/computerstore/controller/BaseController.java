@@ -4,7 +4,7 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import top.year21.computerstore.controller.exception.*;
 import top.year21.computerstore.service.exception.*;
 import top.year21.computerstore.utils.JsonResult;
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 
 /**
  * @author hcxs1986

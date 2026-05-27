@@ -8,7 +8,7 @@ import top.year21.computerstore.controller.exception.ValidCodeNotMatchException;
 import top.year21.computerstore.entity.User;
 import top.year21.computerstore.service.IUserService;
 import top.year21.computerstore.utils.JsonResult;
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 
 
 /**

@@ -10,7 +10,7 @@ import top.year21.computerstore.entity.Favorites;
 import top.year21.computerstore.service.IFavoritesService;
 import top.year21.computerstore.utils.JsonResult;
 
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 
 /**
  * @author hcxs1986

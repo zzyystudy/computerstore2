@@ -10,7 +10,7 @@ import org.springframework.web.multipart.MultipartFile;
 import top.year21.computerstore.controller.exception.*;
 import top.year21.computerstore.service.IUserService;
 import top.year21.computerstore.utils.JsonResult;
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;

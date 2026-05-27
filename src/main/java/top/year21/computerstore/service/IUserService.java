@@ -2,7 +2,7 @@ package top.year21.computerstore.service;
 
 import top.year21.computerstore.entity.User;
 
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 
 /**
  * @author hcxs1986

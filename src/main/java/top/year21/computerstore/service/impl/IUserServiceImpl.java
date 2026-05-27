@@ -7,7 +7,7 @@ import top.year21.computerstore.utils.PasswordEncryptedUtils;
 import top.year21.computerstore.entity.User;
 import top.year21.computerstore.mapper.UserMapper;
 import top.year21.computerstore.service.IUserService;
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 import java.util.Date;
 import java.util.UUID;
 

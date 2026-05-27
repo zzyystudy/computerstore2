@@ -10,7 +10,7 @@ import top.year21.computerstore.service.IOrderService;
 import top.year21.computerstore.utils.JsonResult;
 import top.year21.computerstore.vo.OrderVo;
 
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 import java.util.List;
 
 /**

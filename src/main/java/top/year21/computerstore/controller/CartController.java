@@ -10,7 +10,7 @@ import top.year21.computerstore.service.ICartService;
 import top.year21.computerstore.service.exception.InsertException;
 import top.year21.computerstore.utils.JsonResult;
 import top.year21.computerstore.vo.CartVo;
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 import java.util.Date;
 import java.util.List;
 
