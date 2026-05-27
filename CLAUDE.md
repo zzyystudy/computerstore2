@@ -6,7 +6,7 @@
 
 - **GroupId:** `top.year21`
 - **ArtifactId:** `computerstore`
-- **当前技术栈:** Spring Boot 2.7.0 + JDK 8 + MyBatis 3.5.9 + MySQL 8.0
+- **当前技术栈:** Spring Boot 2.7.0 + JDK 21 (编译目标 17) + MyBatis 3.5.9 + MySQL 8.0
 
 ---
 
@@ -237,8 +237,10 @@ mvn clean package -DskipTests
 | PageHelper | 3.7.4 | MyBatis 分页插件 |
 | Kaptcha | 2.3.2 | 验证码生成 |
 | Alipay SDK | 4.23.26.ALL | 支付宝沙箱支付 |
-| Lombok | 1.18.24 | 代码简化 |
+| Lombok | 1.18.36 | 代码简化 |
 | AspectJ | 1.9.7 | AOP 支持 |
+| maven-compiler-plugin | 3.14.0 | 编译插件 |
+| spring-boot-maven-plugin | 3.2.5 | 打包插件 |
 
 ---
 
