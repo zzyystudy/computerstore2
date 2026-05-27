@@ -22,9 +22,8 @@ mybatis:
     #开启数据库字段自动转换为驼峰命名
     map-underscore-to-camel-case: true
 #配置分页插件
-#照着写就行，别问为什么
 pagehelper:
-  dialect: mysql
+  helper-dialect: mysql
   reasonable: true
   support-methods-arguments: true
   params: count=countSql
