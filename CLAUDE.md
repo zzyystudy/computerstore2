@@ -6,7 +6,7 @@
 
 - **GroupId:** `top.year21`
 - **ArtifactId:** `computerstore`
-- **当前技术栈:** Spring Boot 3.1.12 + JDK 21 (编译目标 21) + MyBatis 3.5.9 + MySQL 8.0
+- **当前技术栈:** Spring Boot 3.5.3 + JDK 21 (编译目标 21) + MyBatis 3.5.9 + MySQL 8.0 + 虚拟线程
 
 ---
 
@@ -23,7 +23,8 @@ store/
 │   ├── migration-risk-report.md         # 迁移风险评估报告
 │   ├── phase0.md                        # Phase 0 迁移记录
 │   ├── phase1.md                        # Phase 1 JDK 升级记录
-│   └── phase2.md                        # Phase 2 Spring Boot 3.1 迁移记录
+│   ├── phase2.md                        # Phase 2 Spring Boot 3.1 迁移记录
+│   └── phase3.md                        # Phase 3 Spring Boot 3.5 + 虚拟线程
 └── src/main/
     ├── java/top/year21/computerstore/
     │   ├── ComputerstoreApplication.java    # 启动类 (@SpringBootApplication + @MapperScan)
@@ -229,8 +230,8 @@ mvn clean package -DskipTests
 
 | 依赖 | 版本 | 说明 |
 |------|------|------|
-| Spring Boot | 3.1.12 | Web 框架 |
-| Spring Framework | 6.0.x | 核心框架 |
+| Spring Boot | 3.5.3 | Web 框架 |
+| Spring Framework | 6.2.x | 核心框架 |
 | MyBatis Spring Boot Starter | 3.0.3 | MyBatis 集成 |
 | MySQL Connector J | 8.x | 数据库驱动 (com.mysql:mysql-connector-j) |
 | Tomcat Embed | 10.1.24 | 内嵌 Web 服务器 |
